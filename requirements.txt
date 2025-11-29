@@ -1,0 +1,10 @@
+langchain
+langchain-google-genai
+langfuse
+langgraph
+requests
+fastapi
+uvicorn
+deepagents
+python-dotenv
+pydantic-settings
